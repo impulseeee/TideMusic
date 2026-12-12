@@ -1,0 +1,134 @@
+[
+  {
+    "title": "海风来信",
+    "artist": "潮汐乐团",
+    "genre": "夏日流行",
+    "album": "海风来信",
+    "src": "./music/1.mp3",
+    "source": "builtin",
+    "id": "s1",
+    "duration": 119,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "霓虹雨巷",
+    "artist": "Neon Bay",
+    "genre": "Lo-fi",
+    "album": "凌晨两点半",
+    "src": "./music/2.mp3",
+    "source": "builtin",
+    "id": "s2",
+    "duration": 140,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "晚霞邮局",
+    "artist": "林间序曲",
+    "genre": "钢琴",
+    "album": "晚霞邮局",
+    "src": "./music/3.mp3",
+    "source": "builtin",
+    "id": "s3",
+    "duration": 139,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "盛夏公路",
+    "artist": "Daytrip",
+    "genre": "独立摇滚",
+    "album": "周末出逃",
+    "src": "./music/4.mp3",
+    "source": "builtin",
+    "id": "s4",
+    "duration": 117,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "柠檬苏打",
+    "artist": "潮汐乐团",
+    "genre": "巴萨诺瓦",
+    "album": "海风来信",
+    "src": "./music/5.mp3",
+    "source": "builtin",
+    "id": "s5",
+    "duration": 121,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "失重星球",
+    "artist": "Orbit 24",
+    "genre": "电子",
+    "album": "月球背面",
+    "src": "./music/6.mp3",
+    "source": "builtin",
+    "id": "s6",
+    "duration": 129,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "雨落青空",
+    "artist": "林间序曲",
+    "genre": "钢琴",
+    "album": "晚霞邮局",
+    "src": "./music/7.mp3",
+    "source": "builtin",
+    "id": "s7",
+    "duration": 138,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "凌晨两点半",
+    "artist": "Neon Bay",
+    "genre": "爵士嘻哈",
+    "album": "凌晨两点半",
+    "src": "./music/8.mp3",
+    "source": "builtin",
+    "id": "s8",
+    "duration": 131,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "玻璃海",
+    "artist": "潮汐乐团",
+    "genre": "轻音乐",
+    "album": "海风来信",
+    "src": "./music/9.mp3",
+    "source": "builtin",
+    "id": "s9",
+    "duration": 145,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "向日葵列车",
+    "artist": "Daytrip",
+    "genre": "轻快流行",
+    "album": "周末出逃",
+    "src": "./music/10.mp3",
+    "source": "builtin",
+    "id": "s10",
+    "duration": 110,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "蓝色梦游",
+    "artist": "Orbit 24",
+    "genre": "氛围电子",
+    "album": "月球背面",
+    "src": "./music/11.mp3",
+    "source": "builtin",
+    "id": "s11",
+    "duration": 132,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  },
+  {
+    "title": "星光入眠",
+    "artist": "林间序曲",
+    "genre": "轻音乐",
+    "album": "晚霞邮局",
+    "src": "./music/12.mp3",
+    "source": "builtin",
+    "id": "s12",
+    "duration": 151,
+    "credit": "原创器乐曲 · 乐器采样署名及许可详见 MP3 注释"
+  }
+]
