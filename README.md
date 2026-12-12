@@ -7,17 +7,19 @@
   <img src="design/desktop.png" alt="潮汐音乐桌面界面设计稿" width="73%" />
 </p>
 
+[在线打开播放器](https://impulseeee.github.io/TideMusic/) · [下载单文件版](https://raw.githubusercontent.com/impulseeee/TideMusic/downloads/v1.0.0/TideMusic-portable.zip) · [查看版本说明](https://github.com/impulseeee/TideMusic/releases/latest)
+
+手机推荐使用在线版。先用 Safari 或 Chrome 打开，添加到主屏幕后再导入歌曲。
+
 ## 下载
 
-从 [GitHub Releases](https://github.com/impulseeee/TideMusic/releases/latest) 选择合适的版本。
-
-| 文件 | 用途 |
+| 版本 | 使用方式 |
 | --- | --- |
-| [TideMusic.html](https://github.com/impulseeee/TideMusic/releases/latest/download/TideMusic.html) | 单文件版，内置界面、封面与 12 首音乐。下载后可用支持本地 HTML 的浏览器打开 |
-| [TideMusic-web.zip](https://github.com/impulseeee/TideMusic/releases/latest/download/TideMusic-web.zip) | 可直接部署到静态网站的构建产物，支持 PWA |
-| [TideMusic.zip](https://github.com/impulseeee/TideMusic/releases/latest/download/TideMusic.zip) | 项目源码、设计稿、内置素材与构建说明 |
+| [单文件版 ZIP · 约 27 MB](https://raw.githubusercontent.com/impulseeee/TideMusic/downloads/v1.0.0/TideMusic-portable.zip) | 解压后用支持本地 HTML 的浏览器打开 TideMusic.html，包含 12 首内置音乐。[校验值](https://raw.githubusercontent.com/impulseeee/TideMusic/downloads/v1.0.0/SHA256SUMS.txt) |
+| [静态网站 ZIP](https://github.com/impulseeee/TideMusic/archive/refs/heads/gh-pages.zip) | 解压后将含 index.html 的目录内容部署到 HTTPS 网站，支持 PWA |
+| [项目源码 ZIP](https://github.com/impulseeee/TideMusic/archive/refs/heads/main.zip) | React 和 Vite 项目、设计稿、内置素材与构建脚本 |
 
-部分手机系统会限制本地 HTML 文件中的脚本和存储。建议用 HTTPS 在线版并添加到主屏幕，首次打开完成缓存后再离线使用。
+部分手机系统限制本地 HTML 文件中的脚本和存储。单文件版适合电脑浏览器，手机可用在线版并在完成缓存后离线播放。
 
 ## 开始听歌
 
