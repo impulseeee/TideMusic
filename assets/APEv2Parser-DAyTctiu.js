@@ -1,0 +1,1 @@
+export{p as APEv2Parser,m as APEv2TagParser}from"./core-pv4S0cOn.js";
